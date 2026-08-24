@@ -64,7 +64,7 @@
                             Ingat saya
                         </label>
                     </div>
-                    <a href="#" class="forgot-link">Lupa password?</a>
+                    <!-- <a href="#" class="forgot-link">Lupa password?</a> -->
                 </div>
 
                 <!-- Login Button -->

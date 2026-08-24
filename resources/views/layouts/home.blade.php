@@ -489,7 +489,7 @@
                                     </div>
                                     <div class="menu-text">Remaining Stock Evaluation</div>
                                 </a>
-                                <a href="#" class="menu-item">
+                                <a href="{{ route('login') }}" class="menu-item">
                                     <div class="menu-icon">
                                         <i class="bi bi-pin-map-fill"></i>
                                     </div>

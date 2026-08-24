@@ -17,6 +17,10 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+            
+            // --- POTONGAN KODE BARU UNTUK ROLE SOP GUDANG ---
+            $table->enum('role', ['supervisor', 'foreman', 'operator', 'manager_ppc'])->default('operator');
+            
             $table->rememberToken();
             $table->timestamps();
         });
